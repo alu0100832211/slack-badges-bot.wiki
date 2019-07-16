@@ -1,2 +1,0 @@
-Barra personalizada
-* safdsfasdf``
