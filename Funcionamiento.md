@@ -1,0 +1,2 @@
+La aplicación instancia estas dos clases y las hace funcionar siempre a la vez para tener toda la funcionalidad.
+Por lo tanto tiene sentido que por cada espacio de trabajo hay una instancia de la aplicación en un peurto distinto, pero para aprovechar el asincronismo también tiene sentido darle la funcinoalidad de atender múltiples espacios de slack creando una aplicación por cada espacio en el mismo proceso. 
