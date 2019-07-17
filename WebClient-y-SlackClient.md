@@ -4,7 +4,7 @@ Esta clase representa la API, es una aplicación que aloja los ficheros JSON que
 ### Funcionalidades
 1. Generar ficheros JSON con el estándar de OpenBadges para las medallas y awards que hay en la aplicación (BadgeService)
 2. Manejar las peticiones para crear nuevas medallas
-
+----------------------------------------------------------------------------------------
 # SlackClient
 Esta clase maneja los mensajes que llegan cuando se usa el comando /badge en slack
 
