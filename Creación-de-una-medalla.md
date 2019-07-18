@@ -6,6 +6,11 @@ Para crear un badge se debe enviar una peticion POST http://vituin-chat.iaas.ull
 {
 "name": "nombre de la medalla",
 "description": "descripción de la medalla",
+"criteria": [ # 0..* criterios
+"criterio 1",
+"criterio 2", 
+"criterio 3"
+]
 "image_data": "datos binarios de la imagen codificado en base64"
 }
 ```
@@ -14,6 +19,11 @@ Para crear un badge se debe enviar una peticion POST http://vituin-chat.iaas.ull
 {
 "name": "nombre de la medalla",
 "description": "descripción de la medalla",
+"criteria": [ # 0..* criterios
+"criterio 1",
+"criterio 2", 
+"criterio 3"
+]
 "image_url": "url de la imagen"
 }
 ```
