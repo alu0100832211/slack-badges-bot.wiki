@@ -2,9 +2,9 @@ Esta clase proporciona una interfaz para la gestión interna de las medallas.
 
 ## Funcionalidades
 ### Operaciones sobre Asociaciones (Awards), Personas (Persons) y Medallas (Badges):
-* **Crear** nueva **asociación** o **medalla**. (La persona se crea automáticamente cuando se crea una asociación)
+* **Crear** nueva **asociación** o **medalla**: La persona se crea automáticamente cuando se crea una asociación.
 * **Listar** todas las **personas**, **asociaciones**, **medallas**.
-* **Borrar** una **asociación** o **medalla**. (Si se borra una medalla, se borran todas sus asociaciones. Si se borran la última asociación de una persona, se borra también la persona)
+* **Borrar** una **asociación** o **medalla**: Si se borra una medalla, se borran todas sus asociaciones. Si se borran la última asociación de una persona, se borra también la persona. También borrar el fichero de persistencia.
 * **Listar** **asociaciones** persona-medalla **de una persona**
 
 ### Comprobación de errores
@@ -15,6 +15,7 @@ Esta clase proporciona una interfaz para la gestión interna de las medallas.
 1. La **personas** de cada **asociación** persona-medalla existe. Si no, se borra la asociación.
 1. La **medallas** de cada **asociación** persona-medalla existe. Si no, se borra la asociación.
 1. Cada **persona** tiene al menos una **asociación**. Si no, se borra la persona.
+1. Cada fichero responde a uno de los objetos.
 
 *********************
 
