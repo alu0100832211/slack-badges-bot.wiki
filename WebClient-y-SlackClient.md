@@ -14,6 +14,6 @@ Esta clase maneja los mensajes que llegan cuando se usa el comando /badge en sla
 3. Listar las asignaciones de medallas a un usuario
 -------------------------------------------------------------------------------------
 ### Funcionamiento
-La aplicación instancia estas dos clases y las hace funcionar siempre a la vez para tener toda la funcionalidad.
-Por lo tanto tiene sentido que por cada espacio de trabajo hay una instancia de la aplicación en un peurto distinto, pero para aprovechar el asincronismo también tiene sentido darle la funcinoalidad de atender múltiples espacios de slack creando una aplicación por cada espacio en el mismo proceso. 
+
+Ambas clases son sub-aplicaciones de una aplicación global porque su funcionamiento siempre es en conjunto. Para aprovechar el asincronismo se podría plantear cómo atender varios espacios de trabajo de slack con la misma aplicación.
 
