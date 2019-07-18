@@ -2,10 +2,10 @@ Esta clase proporciona una interfaz para la gestión interna de las medallas.
 
 ## Funcionalidades
 ### Operaciones sobre Asociaciones (Awards), Personas (Persons) y Medallas (Badges):
-* Crear nuevo
-* Listar todos
-* Borrar uno
-* Listar asociaciones persona-medalla de una persona
+* **Crear** nueva **asociación** o **medalla**. (La persona se crea automáticamente cuando se crea una asociación)
+* **Listar** todas las **personas**, **asociaciones**, **medallas**.
+* **Borrar** una **asociación** o **medalla**. (Si se borra una medalla, se borran todas sus asociaciones. Si se borran la última asociación de una persona, se borra también la persona)
+* **Listar** **asociaciones** persona-medalla **de una persona**
 
 ### Comprobación de errores
 * Existe medalla: devuelve verdadero si hay una medalla con un **nombre** *similar*
@@ -15,3 +15,11 @@ Esta clase proporciona una interfaz para la gestión interna de las medallas.
 1. La **personas** de cada **asociación** persona-medalla existe. Si no, se borra la asociación.
 1. La **medallas** de cada **asociación** persona-medalla existe. Si no, se borra la asociación.
 1. Cada **persona** tiene al menos una **asociación**. Si no, se borra la persona.
+
+*********************
+
+Proceso de funcionamiento
+=========================
+* **Inicialización**:
+1. Persistencia: recuperar objetos Issuer, Person, Badges, Awards
+
