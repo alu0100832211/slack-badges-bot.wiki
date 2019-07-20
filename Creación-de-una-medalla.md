@@ -23,27 +23,13 @@ Datos codificados en JSON con una de las siguientes estructuras:
 "image_data": "datos binarios de la imagen codificado en base64"
 }
 ```
-**Imagen alojada**
-```json
-{
-"name": "nombre de la medalla",
-"description": "descripción de la medalla",
-"criteria": [ 
-    "criterio 1",
-    "criterio 2", 
-    "criterio 3",
-    "se tienen que especificar 1 o más criterios"
-],
-"image_url": "url de la imagen"
-}
-```
 
 ************
 
 **Comprobación de errores**
 
 * En caso de enviar ambos parametros, se usará image_data en primer lugar
-* La petición tiene que tener los **cuatro parámetros** de una de las dos opciones (imagen binaria o alojada)
+* La petición tiene que tener los **cuatro parámetros** de la estructura indicada
 * **name** debe ser un string y no puede ser similar al name de otra medalla ya creada
 * **description** debe ser un string de al menos 6 caracteres.
 * **criteria** debe contener una lista con al menos un criterio para ganar la medalla
