@@ -1,5 +1,13 @@
-Para crear un badge se debe enviar una peticion POST http://vituin-chat.iaas.ull.es/api/badges/create
- con un json en uno de los siguientes formatos:
+Se puede usar la [interfaz de línea de comandos](https://github.com/alu0100832211/badge-cli) para crear un badge.
+Para crear un badge se envía una peticion POST http://vituin-chat.iaas.ull.es/api/badges/create.
+
+**Cabecera**
+
+La cabecera tiene que tener el campo `Content-Type: application/json`
+
+**Cuerpo**
+
+Datos codificados en JSON con una de las siguientes estructuras:
 
 **Imagen binaria**
 ```json
@@ -10,7 +18,7 @@ Para crear un badge se debe enviar una peticion POST http://vituin-chat.iaas.ull
     "criterio 1",
     "criterio 2", 
     "criterio 3",
-    "se pueden especificar 0 o más criterios"
+    "se tienen que especificar 1 o más criterios"
 ],
 "image_data": "datos binarios de la imagen codificado en base64"
 }
@@ -24,11 +32,13 @@ Para crear un badge se debe enviar una peticion POST http://vituin-chat.iaas.ull
     "criterio 1",
     "criterio 2", 
     "criterio 3",
-    "se pueden especificar 0 o más criterios"
+    "se tienen que especificar 1 o más criterios"
 ],
 "image_url": "url de la imagen"
 }
 ```
+
+************
 
 **Comprobación de errores**
 
@@ -45,4 +55,9 @@ Para crear un badge se debe enviar una peticion POST http://vituin-chat.iaas.ull
 
  * TODO: comprobar imágenes para que no se pueda subir código malicioso al servidor, por ejemplo.
 
-
+**Funcionamiento**
+1. **WebService** comprueba errores de formato en la petición POST recibida.
+1. **WebService** Si todo está bien se guarda la imagen recibida en ```badges/{temp_id}.png```.
+1. **WebService** llama a BadgeService.create, pasandole: nombre, descripción, criterios y ruta de la imagen.
+1. **BadgeService.create** crea un objeto Badge y llama a EntityRepository.save con ese objeto.
+1. **EntityRepository.save** persiste la entidad, cambiando el nombre de la imagen a ```badges/{badge_id}.png```.
