@@ -30,10 +30,16 @@ Para crear un badge se debe enviar una peticion POST http://vituin-chat.iaas.ull
 }
 ```
 
+Comprobación de errores
+-----------------------
 * En caso de enviar ambos parametros, se usará image_data en primer lugar
-* En caso de faltar uno o más de los tres parámetros requeridos se devolverá un error
-* En caso de solicitar crear una medalla con un nombre similar al de otra que esté creada, se devolverá un error
-* En caso de enviar una url o una imagen mal codificada se devolverá un error
+* La petición tiene que tener los **cuatro parámetros** de una de las dos opciones (imagen binaria o alojada)
+* **name** debe ser un string y no puede ser similar al name de otra medalla ya creada
+* **description** debe ser un string de al menos 6 caracteres.
+* **criteria** debe contener una lista con al menos un criterio para ganar la medalla
+### Comprobaciónd de errores en la imagen
+* Debe tener formato png
+* Debe tener un tamaño no superior a 1000x1000
 
  * TODO: comprobar imágenes para que no se pueda subir código malicioso al servidor, por ejemplo.
 
