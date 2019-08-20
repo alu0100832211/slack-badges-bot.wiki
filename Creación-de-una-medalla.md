@@ -25,7 +25,7 @@ Codificar mediante [Datos URIs](https://developer.mozilla.org/es/docs/Web/HTTP/B
 "image": "data:[<mediatype>][;base64],<data>" 
 }
 ```
-########La interfaz de línea de comandos codifica la imagen y añade el parámetro "image" con los datos URIs codificados, por lo que se puede omitir.
+La interfaz de línea de comandos codifica la imagen y añade el parámetro "image" con los datos URIs codificados, por lo que **se puede omitir**.
 
 **Imagen alojada en una URL**
 ```json
