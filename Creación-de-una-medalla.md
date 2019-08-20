@@ -22,9 +22,10 @@ Codificar mediante [Datos URIs](https://developer.mozilla.org/es/docs/Web/HTTP/B
     "criterio 3",
     "se tienen que especificar 1 o más criterios"
 ],
-"image": "data:[<mediatype>][;base64],<data>"
+"image": "data:[<mediatype>][;base64],<data>" 
 }
 ```
+########La interfaz de línea de comandos codifica la imagen y añade el parámetro "image" con los datos URIs codificados, por lo que se puede omitir.
 
 **Imagen alojada en una URL**
 ```json
