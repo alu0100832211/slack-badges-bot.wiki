@@ -9,7 +9,10 @@ La cabecera tiene que tener el campo `Content-Type: application/json`
 
 Datos codificados en JSON con una de las siguientes estructuras:
 
-**Imagen binaria**
+**Imagen alojada en local**
+Codificar mediante 
+
+[Datos URIs](https://developer.mozilla.org/es/docs/Web/HTTP/Basics_of_HTTP/Datos_URIs)
 ```json
 {
 "name": "nombre de la medalla",
@@ -20,7 +23,22 @@ Datos codificados en JSON con una de las siguientes estructuras:
     "criterio 3",
     "se tienen que especificar 1 o más criterios"
 ],
-"image_data": "datos binarios de la imagen codificado en base64"
+"image": "data:[<mediatype>][;base64],<data>"
+}
+```
+
+**Imagen alojada en una URL**
+```json
+{
+"name": "nombre de la medalla",
+"description": "descripción de la medalla",
+"criteria": [
+    "criterio 1",
+    "criterio 2", 
+    "criterio 3",
+    "se tienen que especificar 1 o más criterios"
+],
+"image": "URL"
 }
 ```
 
